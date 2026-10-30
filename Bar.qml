@@ -22,7 +22,7 @@ PanelWindow {
             anchors.right: parent.right
             anchors.top: parent.top
             height: 32
-            color: "#3E3E3E"
+            color: "#050000"
 
             RowLayout {
                 anchors {
@@ -52,14 +52,14 @@ PanelWindow {
                     id: title
                     text: niri.focusedWindow?.title ?? ""
                     font.pixelSize: 18
-                    color: "#FAFAFA"
+                    color: "#FAE8E8"
                     font.family: "ComicShannsMono Nerd Font Propo"
                 }
             }
         }
         Rectangle {
             id: underbar
-            color: "#294593"
+            color: "#EE1010"
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.top: bgrect.bottom
