@@ -6,7 +6,7 @@ Rectangle {
     Process {
         id: proc
         running: true
-        command: ["sh", "-c", "fd . -e md /home/smaro/FirstDateIdeas | xargs -d '\n' cat | wc -m"]
+        command: ["sh", "-c", "fd . -e md /home/smaro/FirstDateIdeas --exclude 'Breakfast/' | xargs -d '\n' cat | wc -m"]
         stdout: StdioCollector {
             onStreamFinished: {
                 textBlock.text = this.text;

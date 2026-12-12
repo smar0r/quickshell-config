@@ -22,7 +22,7 @@ PanelWindow {
             anchors.right: parent.right
             anchors.top: parent.top
             height: 32
-            color: "#050000"
+            color: "#88222D31"
 
             RowLayout {
                 anchors {
@@ -59,7 +59,7 @@ PanelWindow {
         }
         Rectangle {
             id: underbar
-            color: "#EE1010"
+            color: "#CC16A085"
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.top: bgrect.bottom

@@ -24,7 +24,7 @@ Rectangle {
         }
 
         anchors.centerIn: textBlock
-        color: "#150505"
+        color: "#677E807E"
         width: textBlock.contentWidth + 4
         height: 22
         radius: 1
